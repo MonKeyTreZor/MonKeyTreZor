@@ -1,10 +1,19 @@
-👋 Hi, I'm @MonKeyTreZor.  
-💀 AI, cybersecurity, trading. Building systems, not following trends.  
-🚀 Self-taught developer with a taste of 42. C, Python, Linux, AWS. Learning by doing with AI, not by diploma.  
-🏗️ I build AI-powered automations that replace tedious workflows and save companies real money.  
-📈 Swing trader | Elliott Wave | 10+ years in finance. Skin in the game.  
-🤖 Building autonomous AI agents & automation infrastructure.  
-💰 Goal: financial independence through code, trading, and relentless discipline.  
-🔗 Open to collab on security, AI, or blockchain projects.  
-📫 monkeytrezor@gmail.com  
-⚡ Stoic mindset. Eckhart Tolle > hustle culture.  
+### Hey, I'm @MonKeyTreZor
+
+**Builder · Trader · Systems thinker** — Shipping calm, deterministic tools across finance, AI, and apps.
+
+Self-taught developer with **42 roots** and **10+ years in financial markets**. Most of my work lives in private repos, focused on turning ideas into lean, working products from scratch.
+
+#### What I build
+- **Trading & AI Execution Systems** — deterministic risk engines, AI-assisted workflows, and autonomous agent infrastructure.
+- **Mobile & Web Products** — native iOS apps (SwiftUI), personal finance tools, and lean SaaS for SMBs.
+- **Indie Games** — 2D strategy & mobile arcade experiments built with Godot 4.
+
+#### Stack
+`Python` · `TypeScript` · `Swift / SwiftUI` · `C` · `GDScript (Godot 4)` · `Docker` · `Linux`
+
+---
+
+*Stoic mindset. Clarity and discipline over hustle culture.*  
+Open to high-signal collaborations in **AI, trading systems, security, or product engineering**.  
+📫 [monkeytrezor@gmail.com](mailto:monkeytrezor@gmail.com)
